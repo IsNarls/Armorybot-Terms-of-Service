@@ -1,0 +1,29 @@
+﻿Armorybot Terms of Service
+
+Effective Date: February 6, 2026
+
+By accessing or using Armorybot ("the Service"), you agree to these Terms of Service ("Terms"). If you do not agree, do not use the Service.
+
+1. Acceptable Use
+You agree to use Armorybot only as documented and intended, and only for lawful purposes. You will not use the Service for any nefarious, abusive, harmful, or unauthorized activity, including but not limited to:
+- harassment, fraud, or deception
+- malware distribution, exploitation, or unauthorized access
+- evasion of platform rules or automation policies
+
+2. Compliance With Laws and Platform Rules
+You are responsible for ensuring your use of Armorybot complies with all applicable laws, regulations, and third‑party platform terms and policies.
+
+3. No Warranty
+Armorybot is provided "as is" and "as available" without warranties of any kind. We do not guarantee that the Service will be error‑free, secure, or uninterrupted.
+
+4. Limitation of Liability
+To the maximum extent permitted by law, we will not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, revenue, or profits arising from your use of the Service.
+
+5. Termination
+We may suspend or terminate access to Armorybot at any time if you violate these Terms or if we reasonably believe your use is harmful, unlawful, or abusive.
+
+6. Changes to These Terms
+We may update these Terms from time to time. Continued use of the Service after changes become effective constitutes acceptance of the updated Terms.
+
+7. Contact
+For questions about these Terms, contact the maintainer of Armorybot.
